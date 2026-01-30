@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dawit Family Profile</title>
+    <link rel="stylesheet" href="sinbo.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home" onclick="showSection('home')">HOME</a></li>
+                <li><a href="#family" onclick="showSection('family')">FAMILY</a></li>
+                <li><a href="#upload" onclick="showSection('upload')">UPLOAD</a></li>
+                <li><a href="#documents" onclick="showSection('documents')">DOCUMENTS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="section-content active">
+        <h1>DAVID DEVELOPER</h1>
+        
+        <div class="home-container">
+            <div class="home-text">
+                <h2>DAWIT DEBELO</h2>
+                <p>My name is Dawit Debelo. I was born in 1994 in the Choman Guduru kebele of the Horo 
+                    Guduru Wellega Zone. I started my primary school education in 2002 at Cheracha Milael
+                    Primary School. I then attended Ifa Choman Secondary School. For my university 
+                    education, I went to Haramaya University, where I studied Information Technology.
+                    I graduated with a degree in Information Technology in 2018.</p>
+            </div>
+            <img src="12.jpg" alt="Dawit Debelo" class="profile-image">
+        </div>
+    </section>
+
+    <!-- Family Members Section -->
+    <section id="family" class="section-content">
+        <h1>Family Members</h1>
+        <div class="family-container">
+            <div class="family-member">
+                <h3>FATHER</h3>
+                <p>My father's name is Debelo Dibaba. He was born in 1974 in the Choman Guduru
+                    kebele of the Horo Guduru Wellega Zone. This was the very year a major political
+                    change began in Ethiopia. The Rise of the Derg
+                    In 1974, a group of military officers known as the Derg (a term meaning "committee")
+                    overthrew Emperor Haile Selassie. They established a Marxist military junta
+                    that ruled Ethiopia until 1991.</p>
+                <img src="41529.jpg" alt="Debelo Dibaba" class="family-image">
+            </div>
+            
+            <div class="family-member">
+                <h3>MOTHER</h3>
+                <p>My mother's name is Abalu Jalata. She was born in 1976 in the Choman Guduru
+                    kebele of the Horo Guduru Wellega Zone. She is the best mother in our area and 
+                    is well-respected for her kindness and religious devotion.</p>
+                <img src="41555.jpg" alt="Abalu Jalata" class="family-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Upload Section -->
+    <section id="upload" class="section-content">
+        <h1>Upload Document</h1>
+        
+        <div id="upload-message" style="display:none; padding:10px; margin:10px 0; border-radius:5px;"></div>
+        
+        <form id="uploadForm" method="POST" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="file_name">Document Name:</label>
+                <input type="text" id="file_name" name="file_name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="file_email">Email:</label>
+                <input type="email" id="file_email" name="file_email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="file">Select File:</label>
+                <input type="file" id="file" name="file" accept=".pdf,.doc,.docx,.txt,.jpg,.jpeg,.png,.gif" required>
+            </div>
+            
+            <button type="submit" class="submit-btn" id="upload-btn">Upload Document</button>
+            <p class="link-text">
+                <a href="#" onclick="showSection('documents')">View Uploaded Documents</a>
+            </p>
+        </form>
+    </section>
+
+    <!-- Documents Section -->
+    <section id="documents" class="section-content">
+        <h1>My Documents</h1>
+        
+        <div id="documents-container">
+            <!-- Documents will be loaded here by JavaScript -->
+            <div id="loading-message">Loading documents...</div>
+            <table id="documents-table" style="display:none;">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Document Name</th>
+                        <th>Email</th>
+                        <th>Upload Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="documents-body">
+                    <!-- Documents will be inserted here -->
+                </tbody>
+            </table>
+            <div id="no-documents" style="display:none; text-align:center; padding:40px;">
+                No documents uploaded yet.
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li>📧 Email: daviddebelo95@gmail.com</li>
+                    <li>📞 Phone: +251 917506646</li>
+                    <li>📍 Address: OROMIA, ETHIOPIA</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <ul class="social-links">
+                    <li><a href="https://www.youtube.com/@DavidDebelo-jn7uy" target="_blank">YouTube</a></li>
+                    <li><a href="https://t.me/dawitdebelo" target="_blank">Telegram</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="dinke.js"></script>
+</body>
+</html>
